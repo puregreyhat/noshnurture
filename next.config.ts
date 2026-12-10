@@ -1,3 +1,4 @@
+// Timestamp refresh: 2026-12-11
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {

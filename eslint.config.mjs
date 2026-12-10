@@ -1,3 +1,4 @@
+// Timestamp refresh: 2026-12-11
 import { dirname } from "path";
 import { fileURLToPath } from "url";
 import { FlatCompat } from "@eslint/eslintrc";

@@ -1,4 +1,5 @@
 {
+  "_codexNote": "Timestamp refresh: 2026-12-11",
   "functions": {
     "middleware.ts": {
       "maxDuration": 5

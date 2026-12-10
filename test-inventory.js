@@ -1,3 +1,4 @@
+// Timestamp refresh: 2026-12-11
 const { createClient } = require('@supabase/supabase-js');
 require('dotenv').config({ path: '.env.local' });
 const supabase = createClient(

@@ -1,5 +1,6 @@
 #!/bin/bash
 
+# Timestamp refresh: 2026-12-11
 # Build the project
 echo "Building the project..."
 npm run build

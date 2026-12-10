@@ -1,3 +1,4 @@
+// Timestamp refresh: 2026-12-11
 /// <reference types="next" />
 /// <reference types="next/image-types/global" />
 import "./.next/dev/types/routes.d.ts";

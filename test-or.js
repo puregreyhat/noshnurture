@@ -1,3 +1,4 @@
+// Timestamp refresh: 2026-12-11
 require('dotenv').config({ path: '.env.local' });
 async function run() {
     const key = process.env.OPENROUTER_API_KEY;
